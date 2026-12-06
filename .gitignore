@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# DeepSeek Harness 项目级配置与 skills（仅本机生效）
+.dsh/
