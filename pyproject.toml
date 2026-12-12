@@ -5,6 +5,8 @@ description = "Python SDK"
 authors = [
     { name = "Li-Wind", email = "872006164@qq.com" }
 ]
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13"
 dependencies = [
     "pendulum>=3.3.0",
