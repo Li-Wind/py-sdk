@@ -222,5 +222,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# DeepSeek Harness 项目级配置与 skills（仅本机生效）
+# DeepSeek Harness Project-level configuration
 .dsh/
+
+# Claude Code Project-level configuration
+.claude/
+.mcp.json
