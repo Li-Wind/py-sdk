@@ -21,3 +21,4 @@ ADR（Architecture Decision Record，架构决策记录）用来记录**重要�
 | 编号 | 标题 | 状态 | 日期 |
 | --- | --- | --- | --- |
 | [ADR-0001](0001-use-mkdocs-material.md) | 使用 MkDocs + Material 管理项目文档 | 已采纳 | 2026-12-12 |
+| [ADR-0002](0002-make-repository-public.md) | 将 py-sdk 仓库从私有转为公开 | 已采纳 | 2026-12-12 |
