@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# DeepSeek Harness Project-level configuration
+.dsh/
+
+# Claude Code Project-level configuration
+.claude/
+.mcp.json
