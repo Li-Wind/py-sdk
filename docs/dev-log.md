@@ -2,6 +2,19 @@
 
 记录实现过程中的关键进展、踩坑和决策线索。按日期倒序排列，最新在最上面。
 
+## 2026-12-13
+
+- 新建 Claude Marketplace [claude-marketplace](https://github.com/Li-Wind/claude-marketplace) 用于辅助开发。
+- 整理并提交了 [Python Software Development Kit Documentation](https://li-wind.github.io/py-sdk/)。
+```bash
+# 发布文档方法
+# 1. Push Docs to dev branch
+# 2. Build site/
+uv run mkdocs build --strict
+# 3. Push to Github Pages
+uv run mkdocs gh-deploy --force
+```
+
 ## 2026-12-12
 
 - 新增 [ADR-0002：将 py-sdk 仓库从私有转为公开](adr/0002-make-repository-public.md)。
