@@ -1,5 +1,6 @@
-site_name: py-sdk 开发文档
+site_name: py-sdk
 site_description: Python Software Development Kit
+site_url: https://li-wind.github.io/py-sdk/
 repo_url: https://github.com/Li-Wind/py-sdk
 repo_name: Li-Wind/py-sdk
 # 每页“编辑此页”按钮指向的分支和目录；合并到 main 后改为 edit/main/docs/
@@ -34,13 +35,8 @@ theme:
 
 nav:
   - 首页: index.md
-  - 架构总览: architecture.md
   - 开发日志: dev-log.md
-  - 指南:
-      - MkDocs + Material 快速上手: guides/mkdocs-quickstart.md
-  - 决策记录:
-      - 说明: adr/index.md
-      - ADR-0001 使用 MkDocs + Material 管理项目文档: adr/0001-use-mkdocs-material.md
+  - 决策记录: adr/index.md
 
 markdown_extensions:
   - admonition

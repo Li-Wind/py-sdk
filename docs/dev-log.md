@@ -4,7 +4,5 @@
 
 ## 2026-12-12
 
-- 建立 docs-as-code 文档体系：新增 `docs/index.md`、`docs/architecture.md`、`docs/dev-log.md` 和 ADR 目录。
-- 引入 `mkdocs-material` 作为开发依赖，新增 `mkdocs.yml`，本地预览命令为 `uv run mkdocs serve`。
-- 约定 ADR 编号规则与模板，新增 [ADR-0001](adr/0001-use-mkdocs-material.md)，正式记录文档工具选型（MkDocs + Material）。
-- 下一步：继续完善 `utils` 模块及其测试，并按模块补充设计文档。
+- 新增 [ADR-0002：将 py-sdk 仓库从私有转为公开](adr/0002-make-repository-public.md)。
+- 新增 [ADR-0001：使用 MkDocs + Material 管理项目文档](adr/0001-use-mkdocs-material.md)。
