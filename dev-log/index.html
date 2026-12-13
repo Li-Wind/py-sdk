@@ -349,6 +349,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-13
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-12-12" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -421,6 +432,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2026-12-13
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-12-12" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -453,6 +475,16 @@
 
 <h1 id="_1">开发日志<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
 <p>记录实现过程中的关键进展、踩坑和决策线索。按日期倒序排列，最新在最上面。</p>
+<h2 id="2026-12-13">2026-12-13<a class="headerlink" href="#2026-12-13" title="Permanent link">&para;</a></h2>
+<ul>
+<li>新建 Claude Marketplace <a href="https://github.com/Li-Wind/claude-marketplace">claude-marketplace</a> 用于辅助开发。</li>
+<li>整理并提交了 <a href="https://li-wind.github.io/py-sdk/">Python Software Development Kit Documentation</a>。</li>
+<li>新增 <a href="../adr/0003-deploy-docs-with-github-actions/">ADR-0003：使用 GitHub Actions 发布文档</a>，推送文档变更到 <code>dev</code> 后自动构建发布，先观察一段时间。</li>
+</ul>
+<p>手动发布命令保留为兜底：</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>mkdocs<span class="w"> </span>build<span class="w"> </span>--strict
+uv<span class="w"> </span>run<span class="w"> </span>mkdocs<span class="w"> </span>gh-deploy<span class="w"> </span>--force
+</code></pre></div>
 <h2 id="2026-12-12">2026-12-12<a class="headerlink" href="#2026-12-12" title="Permanent link">&para;</a></h2>
 <ul>
 <li>新增 <a href="../adr/0002-make-repository-public/">ADR-0002：将 py-sdk 仓库从私有转为公开</a>。</li>
