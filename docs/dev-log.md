@@ -4,9 +4,9 @@
 
 ## 2026-12-13
 
+- 新增 [ADR-0003：使用 GitHub Actions 发布文档](adr/0003-deploy-docs-with-github-actions.md)，推送文档变更到 `dev` 后自动构建发布，先观察一段时间。
 - 新建 Claude Marketplace [claude-marketplace](https://github.com/Li-Wind/claude-marketplace) 用于辅助开发。
 - 整理并提交了 [Python Software Development Kit Documentation](https://li-wind.github.io/py-sdk/)。
-- 新增 [ADR-0003：使用 GitHub Actions 发布文档](adr/0003-deploy-docs-with-github-actions.md)，推送文档变更到 `dev` 后自动构建发布，先观察一段时间。
 
 手动发布命令保留为兜底：
 

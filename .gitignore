@@ -228,3 +228,6 @@ __marimo__/
 # Claude Code Project-level configuration
 .claude/
 .mcp.json
+
+# py-sdk logs
+logs/
