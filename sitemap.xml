@@ -2,30 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://li-wind.github.io/py-sdk/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://li-wind.github.io/py-sdk/dev-log/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://li-wind.github.io/py-sdk/adr/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://li-wind.github.io/py-sdk/adr/0001-use-mkdocs-material/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://li-wind.github.io/py-sdk/adr/0002-make-repository-public/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://li-wind.github.io/py-sdk/adr/0003-deploy-docs-with-github-actions/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://li-wind.github.io/py-sdk/adr/template/</loc>
-         <lastmod>2026-12-13</lastmod>
+         <lastmod>2026-12-26</lastmod>
     </url>
 </urlset>
